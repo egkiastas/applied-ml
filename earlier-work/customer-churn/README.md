@@ -1,3 +1,5 @@
+# Customer Churn Prediction
+
 ## Description
 The aim of this case study is to utilize data to understand customer churn and identify key factors that lead to customer attrition. The main task here is to build machine learning models that can **predict whether a customer is likely to churn** based on the provided data.
 

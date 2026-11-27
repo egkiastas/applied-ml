@@ -1,3 +1,5 @@
+# Optimal Price Prediction
+
 ## Description
 The goal of this task is to **find the optimal price to sell an item** based on various factors. These factors include the product variation ID, sale price, quantity, and day. In order to achieve this goal, we can either suggest price optimization or quantity optimization. The aim is to maximize revenue per product by determining the ideal price point that will result in the greatest profit.
 

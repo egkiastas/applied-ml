@@ -1,3 +1,5 @@
+# User Profile Ranking
+
 ## Description
 The objective of this case study is to **optimize a search engine and email 
 outreach system** by building and evaluating various algorithms and machine 

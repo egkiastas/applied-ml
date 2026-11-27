@@ -1,3 +1,5 @@
+# User Monetization
+
 ## Description
 The aim of this case study is to utilize data to understand what factors drive users 
 to purchase subscriptions on a website. The main task here is to build 
